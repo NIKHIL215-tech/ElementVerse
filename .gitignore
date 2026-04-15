@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.npm-cache/
+.vscode/
+.DS_Store
+.vercel
+.claude/
+.qodo/

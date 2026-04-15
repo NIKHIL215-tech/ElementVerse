@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* ── Element cell animations ── */
+@keyframes glow-cycle {
+  0%   { box-shadow: 0 0 6px 2px #ef444466, 0 0 14px 4px #ef444422; border-color: #ef444488; }
+  14%  { box-shadow: 0 0 6px 2px #f9731666, 0 0 14px 4px #f9731622; border-color: #f9731688; }
+  28%  { box-shadow: 0 0 6px 2px #eab30866, 0 0 14px 4px #eab30822; border-color: #eab30888; }
+  42%  { box-shadow: 0 0 6px 2px #10b98166, 0 0 14px 4px #10b98122; border-color: #10b98188; }
+  57%  { box-shadow: 0 0 6px 2px #06b6d466, 0 0 14px 4px #06b6d422; border-color: #06b6d488; }
+  71%  { box-shadow: 0 0 6px 2px #3b82f666, 0 0 14px 4px #3b82f622; border-color: #3b82f688; }
+  85%  { box-shadow: 0 0 6px 2px #8b5cf666, 0 0 14px 4px #8b5cf622; border-color: #8b5cf688; }
+  100% { box-shadow: 0 0 6px 2px #ef444466, 0 0 14px 4px #ef444422; border-color: #ef444488; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px);   }
+  50%       { transform: translateY(-5px);  }
+}
+
+.element-float-glow {
+  animation:
+    float      3s  ease-in-out linear infinite,
+    glow-cycle 7s  linear       infinite;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #0f172a; }
+::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #475569; }
+
+/* ── Print styles ── */
+@media print {
+  /* Hide navigation and non-content areas */
+  header,
+  nav,
+  .no-print,
+  button:not(.print-keep) {
+    display: none !important;
+  }
+
+  body {
+    background: white !important;
+    color: black !important;
+    font-size: 11px;
+  }
+
+  /* Element cards — 4 per row, crisp borders */
+  .print-card-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 6px !important;
+  }
+
+  .print-card {
+    border: 1px solid #555 !important;
+    background: white !important;
+    color: black !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    padding: 6px !important;
+  }
+
+  .print-card h3,
+  .print-card p,
+  .print-card span {
+    color: black !important;
+  }
+
+  /* Category colour bar stays — printed in greyscale if needed */
+  .print-card .h-1 {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+    height: 3px !important;
+  }
+
+  /* Blank worksheet cells */
+  .worksheet-cell {
+    border: 1px solid #888 !important;
+    background: white !important;
+    aspect-ratio: 1;
+    min-height: 22px;
+  }
+
+  /* Page breaks between sections */
+  .page-break-before { page-break-before: always; }
+}

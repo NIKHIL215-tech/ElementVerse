@@ -1,0 +1,62 @@
+{
+  "mass": {
+    "label": "Atomic Mass",
+    "source": "PubChem Periodic Table",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/"
+  },
+  "electronConfig": {
+    "label": "Electron Configuration",
+    "source": "PubChem Periodic Table",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/"
+  },
+  "electronegativity": {
+    "label": "Electronegativity",
+    "source": "PubChem Periodic Table",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/"
+  },
+  "atomicRadius": {
+    "label": "Atomic Radius",
+    "source": "PubChem Periodic Table",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/"
+  },
+  "ionizationEnergy": {
+    "label": "Ionization Energy",
+    "source": "PubChem Periodic Table",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/"
+  },
+  "electronAffinity": {
+    "label": "Electron Affinity",
+    "source": "PubChem Periodic Table",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/"
+  },
+  "meltingPoint": {
+    "label": "Melting Point",
+    "source": "PubChem Periodic Table",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/"
+  },
+  "boilingPoint": {
+    "label": "Boiling Point",
+    "source": "PubChem Periodic Table",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/"
+  },
+  "density": {
+    "label": "Density",
+    "source": "PubChem Periodic Table",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/"
+  },
+  "crustalAbundance": {
+    "label": "Crustal Abundance",
+    "source": "RSC Periodic Table",
+    "url": "https://www.rsc.org/periodic-table"
+  },
+  "category": {
+    "label": "Category/Block",
+    "source": "IUPAC Periodic Table",
+    "url": "https://iupac.org/what-we-do/periodic-table-of-elements/"
+  },
+  "summary": {
+    "label": "Student Summary",
+    "source": "Curated educational copy",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/"
+  }
+}
